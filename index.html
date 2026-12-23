@@ -921,6 +921,74 @@ ctx[note[1]](...note.slice(2))</div></div>
 .pg-ch{display:flex;flex-direction:column;gap:6px}
 .pg-ch label{display:flex;gap:8px;align-items:flex-start;font-size:.9rem;background:#ffffff0a;border-radius:10px;padding:8px 10px;cursor:pointer}
 .pg-ch input{accent-color:var(--c2);width:18px;height:18px;margin-top:2px}
+/* part 18 expanded */
+.xb{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.xb h3{color:var(--c5)}
+.xi-tabs,.ls-tabs{display:flex;gap:6px;flex-wrap:wrap}
+.xi-tabs button,.ls-tabs button{all:unset;cursor:pointer;font:800 .85rem var(--body);padding:8px 12px;border-radius:999px;background:#ffffff12;border:1.5px solid var(--line);transition:transform .15s}
+.xi-tabs button.on{background:var(--gold);color:var(--dark);border-color:var(--gold)}
+.ls-tabs button.on{background:var(--c2);color:var(--dark);border-color:var(--c2)}
+.ls-tabs button.dn:after{content:" ✓";color:var(--c3)}
+.ls-tabs button.on.dn:after{color:var(--dark)}
+.xi-tabs button:active,.ls-tabs button:active{transform:scale(.95)}
+.xi-card,.ls{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:10px;animation:xiIn .35s}
+@keyframes xiIn{from{opacity:0;transform:translateY(8px)}}
+.xi-card h3{color:var(--gold)}
+.xi-like{background:#ffffff0c;border-left:4px solid var(--c5);border-radius:10px;padding:8px 12px;font-size:.92rem}
+.xi-eng{display:flex;flex-direction:column;gap:4px;counter-reset:xi}
+.xi-eng div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:8px;align-items:start;background:#ffffff08;border-radius:10px;padding:6px 8px}
+.xi-eng code{font:12px/1.45 ui-monospace,Menlo,monospace;color:#ffe9b8;white-space:pre-wrap;word-break:break-word}
+.xi-eng span{font-size:.86rem}
+@media(max-width:520px){.xi-eng div{grid-template-columns:1fr}}
+.hb{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;position:relative}
+.hb div{background:#ffffff0c;border:1.5px solid var(--line);border-radius:14px;padding:10px 4px;text-align:center;font:800 .74rem var(--body);transition:background .2s,transform .2s,border-color .2s}
+.hb div b{display:block;font-size:1.5rem;margin-bottom:4px}
+.hb div.on{background:var(--c2);color:var(--dark);border-color:var(--c2);transform:translateY(-4px)}
+.ft{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.ft-dots{display:flex;gap:5px}.ft-dots i{flex:1;height:5px;border-radius:3px;background:#ffffff18}.ft-dots i.on{background:var(--c3)}
+.ft-file{font:800 .74rem ui-monospace,Menlo,monospace;color:var(--c3)}
+.ft h4{font:400 1.25rem var(--display);color:var(--ink);margin:0}
+.ft-type{background:#fffaf0;color:#3a2a3a;border-radius:12px;padding:10px 12px;font:700 .95rem var(--body);min-height:3em;border:3px solid #6a4a3a}
+.bp{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;align-items:start}
+.bp-cv{background:repeating-conic-gradient(#ffffff10 0 25%,#ffffff04 0 50%) 0 0/10px 10px;border-radius:14px;border:1.5px solid var(--line);padding:6px}
+.bp-cv canvas{width:100%;aspect-ratio:32/40;image-rendering:pixelated;image-rendering:crisp-edges;display:block}
+.bp-what{font:800 .95rem var(--body);color:var(--c5)}
+.bp-code{max-height:190px;overflow:auto;font-size:11.5px}
+.bp-code .hl{background:var(--c5);color:var(--dark);border-radius:4px}
+.bp-code .dim{opacity:.35}
+.sm-btns{display:flex;gap:6px;flex-wrap:wrap}
+.sm{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:720px){.sm{grid-template-columns:1fr 1fr}}
+.sm .code{min-height:120px;white-space:pre-wrap;word-break:break-all}
+.sm .flash{background:var(--c4);color:var(--dark);border-radius:4px;animation:smF 1.2s forwards}
+@keyframes smF{to{background:transparent;color:inherit}}
+.xcake{display:flex;flex-direction:column-reverse;gap:4px}
+.xcake div{border-radius:10px;padding:8px 12px;font:800 .82rem var(--body);display:flex;justify-content:space-between;gap:8px;color:var(--dark)}
+.xcake small{font:700 .72rem var(--body);opacity:.75;text-align:right}
+.big8{display:flex;flex-direction:column;gap:6px}
+.big8 button{all:unset;cursor:pointer;display:grid;grid-template-columns:92px minmax(0,1fr) 64px;gap:8px;align-items:center;font:800 .8rem ui-monospace,Menlo,monospace}
+.big8 i{display:block;height:14px;border-radius:7px;background:linear-gradient(90deg,var(--c4),var(--c2))}
+.big8 small{font:700 .74rem var(--body);color:var(--soft);text-align:right}
+.cx-like{background:#ffffff0c;border-left:4px solid var(--c3);border-radius:10px;padding:8px 12px;font-size:.9rem}
+.gl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:6px}
+.gl div{background:#ffffff0c;border-radius:10px;padding:8px 10px;font-size:.85rem}
+.gl b{color:var(--gold);font-family:ui-monospace,Menlo,monospace}
+/* part 19 expanded */
+.ls h3{color:var(--c2)}
+.ls-try{background:#ffffff0c;border-left:4px solid var(--gold);border-radius:10px;padding:8px 12px;font-size:.9rem}
+.ls-try ul{margin:4px 0 0;padding-left:18px}
+.ls-game{font-size:.85rem;color:var(--soft)}
+.pg-stage{position:relative}
+.pg-screen canvas{touch-action:none;cursor:crosshair}
+.pg-grid{position:absolute;inset:0;border-radius:10px;pointer-events:none;display:none;background-image:linear-gradient(#0000004d 1px,transparent 1px),linear-gradient(90deg,#0000004d 1px,transparent 1px);background-size:calc(100% / 12) calc(100% / 9)}
+.pg-grid.on{display:block}
+.pg-xy{font:800 .8rem ui-monospace,Menlo,monospace;color:var(--gold)}
+.pg-col{position:relative;overflow:hidden}
+.pg-col input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
+.pg-ch details{background:#ffffff0a;border-radius:10px;padding:4px 10px 8px;margin:-2px 0 4px 34px;font-size:.85rem}
+.pg-ch summary{cursor:pointer;font-weight:800;color:var(--soft);padding:4px 0}
+.pg-ch pre{white-space:pre-wrap;font:12px/1.45 ui-monospace,Menlo,monospace;color:#ffe9b8;margin:6px 0 0}
+
 </style>
 
 <!-- TIMELINE -->
@@ -936,32 +1004,101 @@ ctx[note[1]](...note.slice(2))</div></div>
 <section class="sec" id="everyfile"><div class="in">
   <span class="eyebrow">Part 18 · Exactly how it was coded</span>
   <h2>Every file, explained</h2>
-  <p>The whole game is <b id="cx-total"></b>. Each chapter page is glued together from these files by one little build script, in a fixed order, so later files can add to earlier ones without changing them. Tap any file to see what it does, how big it is, which functions live in it, and a real piece of its code.</p>
+  <p class="lead">You don't need to know any code for this part. I'll start from zero, show you the five ideas the whole game is built from, then walk you through what happens inside the phone when you press a button. After that, every file is yours to open.</p>
+
+  <div class="xb">
+    <h3>🍳 First: what even is code?</h3>
+    <p>Code is a recipe. A recipe says "crack two eggs, whisk, pour into the pan". Code says "draw a green square here, draw Tom over there, if it's midnight send her to bed". The phone is a very fast, very literal cook. It does <b>exactly</b> what the recipe says, in order, top to bottom, and it never guesses.</p>
+    <p>The game is written in a language called <b>JavaScript</b>. Every phone and laptop already knows how to read it, which is why the game just opens in a browser with nothing to install.</p>
+    <p>The whole recipe book is <b id="cx-total"></b>. That sounds huge, but it's made from the same five ideas used over and over again. Learn those five and you can read any of it.</p>
+  </div>
+
+  <h3 style="color:var(--gold);margin-top:6px">The five ideas everything is made of</h3>
+  <p style="color:var(--soft);font-size:.9rem">Tap each one. You'll see real code from the game, then the same thing in plain English.</p>
+  <div class="xi-tabs" id="xi-tabs"></div>
+  <div class="xi-card" id="xi-card" aria-live="polite"></div>
+
+  <h3 style="color:var(--c2);margin-top:10px">💓 The heartbeat: what happens 60 times a second</h3>
+  <p>A game isn't a video. Nothing is recorded. Every single picture you see is drawn fresh, from nothing, about 60 times every second. Each one is called a <b>frame</b>, and every frame goes through the same five steps. Here it is slowed right down so you can watch it.</p>
+  <div class="hb" id="hb"></div>
+  <div class="row" style="align-items:center;gap:10px"><label style="font:800 .85rem var(--body);color:var(--soft)">Speed</label><input type="range" id="hb-sp" min="0" max="3" step="1" value="0" style="flex:1;accent-color:var(--c2)"><span id="hb-spl" style="font:800 .85rem var(--body);min-width:96px;text-align:right">1 step a second</span></div>
+  <p id="hb-say" style="background:#ffffff0c;border-radius:12px;padding:10px 12px;min-height:3.2em"></p>
+  <p style="font-size:.85rem;color:var(--soft)">Frames drawn since you opened this: <b id="hb-n" style="color:var(--gold)">0</b>. At full speed the real game does all five steps in about 16 thousandths of a second. That's why it looks smooth.</p>
+
+  <h3 style="color:var(--c3);margin-top:10px">👆 Follow one tap</h3>
+  <p>Let's follow exactly what happens when you walk up to Tom and press <b>A</b>. Press Next to go one step at a time.</p>
+  <div class="ft" id="ft"></div>
+
+  <h3 style="color:var(--c5);margin-top:10px">🧍 How a person is built, one square at a time</h3>
+  <p>There are no pictures of people in the game. Every character is drawn by code, one coloured rectangle at a time, every frame. Drag the slider and watch the code build us, line by line. The highlighted line is the one being drawn right now.</p>
+  <div class="row" style="gap:6px"><button class="btn ghost" type="button" id="bp-d">Danoya</button><button class="btn ghost" type="button" id="bp-m">Doodi</button></div>
+  <div class="bp">
+    <div class="bp-cv"><canvas id="bp-cv" width="32" height="40"></canvas></div>
+    <div style="display:flex;flex-direction:column;gap:8px;min-width:0">
+      <input type="range" id="bp-r" min="0" max="10" value="10" style="accent-color:var(--c5)">
+      <div class="bp-what" id="bp-what"></div>
+      <div class="code bp-code" id="bp-code"></div>
+    </div>
+  </div>
+  <p style="font-size:.85rem;color:var(--soft)"><code>R(x, y, width, height, colour)</code> is the game's own little drawing word. It's the single most used line in the whole game. Walking is just this, drawn again with the legs nudged one square.</p>
+
+  <h3 style="color:var(--c4);margin-top:10px">🧠 How the game remembers you</h3>
+  <p>Everything the game knows about your playthrough lives in one box called <code>S</code> (short for save). Your day, your coins, your seeds, how much everyone likes you. Press the buttons and watch <code>S</code> change. Every night when you sleep, the game turns <code>S</code> into plain text and tucks it into your phone. That's what saving is.</p>
+  <div class="sm-btns" id="sm-btns"></div>
+  <div class="sm">
+    <div><div class="eyebrow">What S looks like</div><div class="code" id="sm-s"></div></div>
+    <div><div class="eyebrow">What the phone actually keeps</div><div class="code sm-txt" id="sm-t">Nothing yet. Sleep to save. 🌙</div></div>
+  </div>
+  <p id="sm-say" style="font-size:.9rem;color:var(--soft)"></p>
+
+  <h3 style="color:var(--c3);margin-top:10px">🧩 How 38 files become one game</h3>
+  <p>I didn't write one giant file. I wrote small files, each with one job, like chapters in a recipe book. Then a tiny build script glues them together, always in the same order, into one page for each chapter.</p>
   <div class="pipe" aria-label="How a chapter is built"><span>📄 38 source files</span><span class="ar">→</span><span>🧩 buildpub.sh</span><span class="ar">→</span><span>📦 one big script</span><span class="ar">→</span><span>🎮 chapter1.html … chapter6.html</span></div>
+  <div class="xcake" id="xcake"></div>
+  <p style="font-size:.9rem">The order matters. The engine goes in first, so everything after it can use its words. Chapter files go on top and only add new things. That's how one engine carries five completely different games without me rewriting it each time.</p>
+
+  <h3 style="color:var(--gold);margin-top:10px">📦 The biggest files</h3>
+  <div class="big8" id="big8"></div>
+
+  <h3 style="color:var(--c2);margin-top:10px">📂 Now open any file</h3>
+  <p>Tap a file to see what it does in plain English, what it's like, when it runs, how big it is, and a real piece of its code.</p>
   <div class="cx-panel" id="cx-panel" aria-live="polite"><h3>Pick a file 👇</h3><p style="color:var(--soft)">Start with <b>p1.js</b>. That's where the world begins.</p></div>
   <div id="cx-groups" style="display:flex;flex-direction:column;gap:14px"></div>
+
+  <h3 style="color:var(--c4);margin-top:10px">📖 Little dictionary</h3>
+  <div class="gl" id="gl"></div>
 </div></section>
 
 <!-- PLAYGROUND -->
 <section class="sec" id="playground"><div class="in">
   <span class="eyebrow">Part 19 · Your turn to code</span>
   <h2>Write your own code</h2>
-  <p>This is a real little code editor. Whatever you type here draws on the screen, using the same ideas as the game: coloured squares, numbers for places, and a loop for movement. Start with an example, change a number, press <b>Run</b>, and watch what happens. You can't break anything. I promise. 💛</p>
+  <p class="lead">This is a real little code editor, and you can't break anything. I promise. 💛 If you've never coded before, start with Lesson 1 and go in order. Each lesson takes about two minutes.</p>
+
+  <h3 style="color:var(--c2)">🎓 Eight tiny lessons</h3>
+  <div class="ls-tabs" id="ls-tabs"></div>
+  <div class="ls" id="ls" aria-live="polite"></div>
+
+  <h3 style="color:var(--gold);margin-top:6px">✏️ The editor</h3>
   <div class="pg-ex" id="pg-ex"></div>
   <div class="pg-wrap">
     <div style="display:flex;flex-direction:column;gap:8px">
       <textarea id="pg-code" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Your code"></textarea>
-      <div class="row"><button class="btn" id="pg-run" type="button">▶ Run</button><button class="btn ghost" id="pg-reset" type="button">↺ Reset example</button></div>
+      <div class="row" style="gap:6px;flex-wrap:wrap"><button class="btn" id="pg-run" type="button">▶ Run</button><button class="btn ghost" id="pg-reset" type="button">↺ Reset</button><label class="btn ghost pg-col">🎨 Colour<input type="color" id="pg-col" value="#ff7eb6"></label></div>
       <div id="pg-err"></div>
     </div>
-    <div style="display:flex;flex-direction:column;gap:10px">
-      <div class="pg-screen"><canvas id="pg-cv" width="96" height="72" aria-label="Your drawing"></canvas></div>
-      <p style="font-size:.82rem;color:var(--soft)">The screen is 96 squares wide and 72 tall. Top left is <code>0,0</code>. Bigger <code>x</code> moves right, bigger <code>y</code> moves down.</p>
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <div class="pg-screen"><div class="pg-stage"><canvas id="pg-cv" width="96" height="72" aria-label="Your drawing"></canvas><div class="pg-grid" id="pg-grid"></div></div></div>
+      <div class="row" style="gap:6px;flex-wrap:wrap;align-items:center"><button class="btn ghost" id="pg-gb" type="button">▦ Grid</button><button class="btn ghost" id="pg-save" type="button">📸 Save picture</button><span id="pg-xy" class="pg-xy">Touch the screen to see x and y</span></div>
+      <p style="font-size:.82rem;color:var(--soft)">The screen is 96 squares wide and 72 tall. Top left is <code>0,0</code>. Bigger <code>x</code> moves right, bigger <code>y</code> moves down. Tap 🎨 to pick a colour, and its code goes right where your cursor is.</p>
     </div>
   </div>
-  <h3 style="color:var(--c2)">Your toolbox</h3>
+  <h3 style="color:var(--c2)">🧰 Your toolbox</h3>
   <div class="pg-ref" id="pg-ref"></div>
-  <h3 style="color:var(--gold)">Little challenges</h3>
+  <h3 style="color:var(--c3)">🩹 When it says Oops</h3>
+  <div class="pg-ref" id="pg-oops"></div>
+  <h3 style="color:var(--gold)">⭐ Little challenges</h3>
+  <p style="font-size:.9rem;color:var(--soft)">Tick them off as you go. Stuck? Open the hint first, and only peek at the answer if you really need to.</p>
   <div class="pg-ch" id="pg-ch"></div>
 </div></section>
 
@@ -984,10 +1121,7 @@ var TL=[
 ["14 Nov 2026","#ff7eb6","First polish","Chapter 1 got its first round of fixes from real play.","Updates"],
 ["17 Nov 2026 · 18:47 to 23:55","#2ec4a6","Two phones, one valley","Co op night. Two people, two phones, one game. Six uploads in one evening, from quarter to seven until five to midnight, getting it smooth.","Co op"],
 ["18 Nov 2026 · 17:51","#a77bff","The bonus chapter","Valley Days: a playground for two, with the duo finishing moves. The menu got its new button the same evening.","Chapter 6"],
-["22 and 24 Nov 2026","#ff6f5e","Finishing touches","Chapters 2 to 6 updated, then Chapter 5, the bonus chapter and the menu once more.","Updates"],
-["15 Dec 2026","#ffd34d","Two Lights","A new part of Chapter 5, made for you and Judy to play together.","New part"],
-["December 2026","#ff7eb6","How to Cook a Valley","The big explainer at the top of this page, written for you, because you had so many good questions.","For Danoya"],
-["23 Dec 2026","#2ec4a6","You are here","This timeline, every file explained, and a playground where you write your own code. Scroll down. 💛","Today"]];
+["22 and 24 Nov 2026","#ff6f5e","Finishing touches","Chapters 2 to 6 updated, then Chapter 5, the bonus chapter and the menu once more.","Updates"]];
 $("tl").innerHTML=TL.map(function(e){return'<div class="tl-i" style="--dot:'+e[1]+'"><div class="tl-when">'+e[0]+'</div><h3>'+e[2]+'</h3><p>'+e[3]+'</p><span class="tl-tag">'+e[4]+'</span></div>'}).join("");
 var io="IntersectionObserver" in window?new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("on");io.unobserve(x.target)}})},{threshold:.15}):null;
 [].forEach.call(document.querySelectorAll(".tl-i"),function(el){if(io)io.observe(el);else el.classList.add("on")});
@@ -1038,24 +1172,113 @@ $("cx-total").textContent=T[3]+" files, "+T[1].toLocaleString("en-GB")+" lines a
 var ghtml="";GROUPS.forEach(function(g){ghtml+='<div class="cx-group"><h3>'+g[0]+'</h3><div class="cx-files">'+g[1].filter(function(f){return F[f]}).map(function(f){return'<button class="cx-f" type="button" data-f="'+f+'">'+f+'<small>'+kb(F[f].b)+'</small></button>'}).join("")+'</div></div>'});$("cx-groups").innerHTML=ghtml;
 function esc(s){return String(s).replace(/[&<>]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})}
 function show(f){var d=F[f],t=DESC[f]||[f,""];[].forEach.call(document.querySelectorAll(".cx-f"),function(b){b.classList.toggle("on",b.dataset.f===f)});
- $("cx-panel").innerHTML='<h3>'+f+'</h3><p><b>'+t[0]+'.</b> '+t[1]+'</p><div class="cx-meta"><span>'+kb(d.b)+'</span><span>'+d.l.toLocaleString("en-GB")+' lines</span><span>'+d.f+' functions</span><span>'+Math.round(d.b/T[0]*1000)/10+'% of the game</span></div><div class="cx-bar"><i style="width:'+Math.max(2,d.b/maxB*100)+'%"></i></div>'+(d.names.length?'<div class="cx-names">First functions: '+d.names.map(esc).join(", ")+'</div>':'')+'<div class="eyebrow" style="margin-top:4px">A real piece of it</div><div class="code">'+esc(d.snip)+'</div>'}
+ $("cx-panel").innerHTML='<h3>'+f+'</h3><p><b>'+t[0]+'.</b> '+t[1]+'</p>'+(LIKE[f]?'<div class="cx-like">🍳 <b>Think of it as</b> '+LIKE[f][0]+'<br>⏱️ <b>When it runs:</b> '+LIKE[f][1]+'</div>':'')+'<div class="cx-meta"><span>'+kb(d.b)+'</span><span>'+d.l.toLocaleString("en-GB")+' lines</span><span>'+d.f+' functions</span><span>'+Math.round(d.b/T[0]*1000)/10+'% of the game</span></div><div class="cx-bar"><i style="width:'+Math.max(2,d.b/maxB*100)+'%"></i></div>'+(d.names.length?'<div class="cx-names">First functions: '+d.names.map(esc).join(", ")+'</div>':'')+'<div class="eyebrow" style="margin-top:4px">A real piece of it</div><div class="code">'+esc(d.snip)+'</div>'}
 [].forEach.call(document.querySelectorAll(".cx-f"),function(b){b.onclick=function(){show(b.dataset.f);if(innerWidth<720)$("cx-panel").scrollIntoView({behavior:"smooth",block:"nearest"})}});
+var LIKE={"p1.js":["the ground floor of a house. Everything else stands on it.","Every frame, to draw the world."],"p2.js":["the heart and the memory. It keeps the beat and remembers everything.","All the time. The heartbeat never stops."],"p3.js":["the voice. Whenever anyone talks, this is speaking.","Whenever a box, a question or a pop up message appears."],"p4.js":["the hands. It turns your taps into actions.","Whenever you touch the pad or press A, and every morning."],"aud.js":["the DJ in the corner who never misses a cue.","Whenever a scene changes and the music should too."],"scene.js":["the stage crew moving props around between scenes.","During cutscenes."],"npc.js":["a timetable on the fridge for every villager.","Every frame, to put everyone where they should be at that hour."],"cast.js":["a script with everyone's lines in it.","Whenever you talk to someone in Chapter 1."],"expand.js":["the builders who came back and made the valley bigger.","When the map is drawn and you visit the new places."],"camp.js":["the campfire nights, wrapped up in one file.","On campfire nights and Lantern Night."],"secret.js":["a treasure map with the X hidden.","When you stumble onto a hidden spot."],"opening.js":["the opening credits of a film.","Once, before Chapter 1 begins."],"house.js":["our little home, room by room.","Whenever you're inside the house."],"ch2.js":["flipping the camera around so the story is told from your side.","All through Chapter 2."],"ch2ev.js":["the fun fair games tent of Chapter 2.","When a Chapter 2 event or minigame starts."],"ch2sq.js":["the little favours neighbours ask you for.","When you help someone in Chapter 2."],"ch3.js":["a whole second game hiding under the first one.","All through Chapter 3, room by room."],"ch4.js":["the night shift, when the spirits come out.","After dusk in Chapter 4."],"ch5a.js":["the rules of a board game: whose turn, what each move does.","Every fight in Chapter 5."],"ch5b.js":["the art department for Chapter 5.","Every frame of Chapter 5, drawing heroes and places."],"ch5c.js":["the storyteller for the road to the Door.","Between fights, when the story moves on."],"ch5d.js":["the last painting, drawn one stroke at a time.","At the very end."],"ed5h.js":["the sky painted behind the last painting.","At the very end, behind the Door."],"armoury.js":["a dressing room before the big fight.","When you visit the armoury in Chapter 5."],"extras.js":["a sticker album you fill as you play.","When you unlock a song or a badge."],"photo.js":["a camera in your pocket.","When you press the photo button."],"joy.js":["a thumb stick, like on a controller.","Whenever you play on a phone."],"qs.js":["the instructions card in the board game box.","When you open how to play."],"cutsel.js":["a DVD scene menu.","When you pick a scene to rewatch."],"cutexit.js":["a polite usher showing you out of the cinema.","When you leave a rewatched scene."],"exitbtn.js":["the door back to the hallway.","Whenever you tap exit."],"decor_it.js":["a single flower in a vase.","Once, when the page loads."],"tail.js":["the bow tied on the parcel.","Last, to close everything up."],"trk_c1.js":["a name tag that says Chapter 1.","Once, when Chapter 1 loads."],"trk_c2.js":["a name tag that says Chapter 2.","Once, when Chapter 2 loads."],"head.html":["the frame around a painting.","First, when any chapter page opens."],"lay.html":["the floor plan of the screen.","When the page opens, before the game starts."],"buildpub.sh":["the glue gun. It isn't in the game, it makes the game.","Only on my laptop, when I build a new version."]};
+/* ---------- part 18: five ideas ---------- */
+var IDEAS=[
+["📦 Variables","A variable is a labelled box","A variable is a name with something inside it. The game keeps your coins in a box called <code>S.coins</code>. When you sell a turnip, it doesn't rewrite the whole game, it just changes the number in that one box.","Like the jar on the shelf labelled SUGAR. The label stays the same, what's inside can change.",[["S.coins = 40","Make a box called coins and put 40 in it."],["S.coins = S.coins + 15","Take what's in the box, add 15, put it back."],["S.day = S.day + 1","Every morning, the day box goes up by one."]]],
+["🧑‍🍳 Functions","A function is a named recipe","A function is a set of steps with a name, so you can say the name instead of repeating the steps. The game has a function called <code>person</code> that draws a whole character. Every villager, me and you are drawn by calling it.","Like writing \"make the batter\" in a recipe instead of listing flour, eggs and milk every time.",[["function hearts(who) {","Here's a recipe called hearts. Tell it who."],["  return S.love[who] || 0","Look up how much they like you. If nothing's there yet, say 0."],["}","End of the recipe."],["hearts(\"tom\")","Now use it: how much does Tom like her?"]]],
+["🔁 Loops","A loop repeats steps for you","A loop says \"do this again and again\". The map is 64 squares wide and 100 tall. Nobody writes 6,400 lines to draw it. Two loops walk across every row and every column and draw each square.","Like \"stir 20 times\". You don't write stir twenty times, you write it once and count.",[["for (let y = 0; y < 100; y++) {","Start at row 0. Keep going until row 99, one row at a time."],["  for (let x = 0; x < 64; x++) {","In each row, go across all 64 columns."],["    drawTile(x, y)","Draw that one square of the map."],["  }","Next column."],["}","Next row. When they're all done, the map is on screen."]]],
+["🔀 If","If lets the game make decisions","An if checks something and only runs the steps when it's true. This is how the game knows when to send you to bed, when a heart event should play, or whether you have enough coins.","Like \"if the cake is golden, take it out\". If not, it stays in.",[["if (S.min >= 1440) {","Is the clock at midnight or later? (1440 minutes is 24 hours.)"],["  passOut()","Then she faints from tiredness and wakes up at home."],["} else {","If it's not midnight yet..."],["  S.min = S.min + 1","...just let one more minute tick by."],["}","Done deciding."]]],
+["🗂️ Objects","An object is a box of boxes","An object keeps lots of related variables together under one name. Each villager is an object holding their name, their colours, their hair style and where they live. The whole save file is one big object.","Like a recipe card: one card, with the title, the ingredients and the cooking time all on it.",[["var tom = {","Make a card called tom."],["  name: \"Tom\",","His name."],["  hair: \"#6a4a2a\",","His hair colour, as a colour code."],["  hs: \"short\"","His hair style."],["}","Close the card. Now tom.hair means #6a4a2a."]]]];
+var xiOn=0;
+$("xi-tabs").innerHTML=IDEAS.map(function(d,i){return'<button type="button" data-i="'+i+'">'+d[0]+'</button>'}).join("");
+function xiShow(i){xiOn=i;[].forEach.call($("xi-tabs").children,function(b,k){b.classList.toggle("on",k===i)});var d=IDEAS[i];
+ $("xi-card").innerHTML='<h3>'+d[1]+'</h3><p>'+d[2]+'</p><div class="xi-like">🍳 '+d[3]+'</div><div class="eyebrow">Code, then plain English</div><div class="xi-eng">'+d[4].map(function(l){return'<div><code>'+esc(l[0])+'</code><span>'+l[1]+'</span></div>'}).join("")+'</div>';
+ var c=$("xi-card");c.style.animation="none";void c.offsetWidth;c.style.animation=""}
+[].forEach.call($("xi-tabs").children,function(b){b.onclick=function(){xiShow(+b.dataset.i)}});xiShow(0);
+/* ---------- heartbeat ---------- */
+var HB=[["👆","Listen","Did a thumb touch the pad or the A button? The game checks and remembers which way you want to go."],["🚶","Move","Everyone moves a tiny bit: you, the villagers on their schedules, the clouds, the fish. The clock ticks forward."],["🗺️","Map","The whole visible part of the valley is drawn, square by square: grass, water, paths, houses, trees."],["🧍","People","Everyone is drawn on top of the map, from the back of the screen to the front, so people in front cover people behind."],["💬","Words","Last come the things on top of everything: the dialogue box, hearts, the clock and the buttons. Then the frame is done, and it all starts again."]];
+$("hb").innerHTML=HB.map(function(h){return'<div><b>'+h[0]+'</b>'+h[1]+'</div>'}).join("");
+var SPD=[[1000,"1 step a second"],[300,"quicker"],[60,"fast"],[3,"real speed"]],hbI=0,hbN=0,hbT=0,hbLast=0;
+$("hb-sp").oninput=function(){$("hb-spl").textContent=SPD[this.value][1]};
+function hbTick(ts){var ms=SPD[$("hb-sp").value][0];if(ts-hbLast>=ms){hbLast=ts;hbI=(hbI+1)%5;if(hbI===0)hbN++;[].forEach.call($("hb").children,function(d,k){d.classList.toggle("on",k===hbI)});
+ $("hb-say").innerHTML=ms>=300?'<b>Step '+(hbI+1)+' · '+HB[hbI][1]+'.</b> '+HB[hbI][2]:'<b>Too fast to read now.</b> This is closer to how the phone sees it. Slide back to 1 step a second to read each step.';$("hb-n").textContent=hbN.toLocaleString("en-GB")}requestAnimationFrame(hbTick)}
+requestAnimationFrame(hbTick);
+/* ---------- follow one tap ---------- */
+var FT=[["joy.js · p4.js","Your thumb touches A","The phone tells the page \"a finger landed here\". The button's code catches that and calls a function named <code>pressA()</code>. Nothing has happened in the game yet, it's just been told."],
+["p4.js · pressA()","First question: is a box already open?","If a dialogue box is open, pressing A means \"next line please\", so it calls <code>advance()</code>. If not, it means \"do something with what's in front of me\", so it calls <code>interact()</code>. One button, two jobs, decided by a single if."],
+["p4.js · interact()","What's in front of her?","It works out the square you're facing from where you stand and which way you look. Then it checks, in order: is there a person? A crop to water? The water to fish in? A door? Here, it finds Tom."],
+["cast.js","What does Tom say today?","Tom has lots of lines. The game picks one using what's in <code>S</code>: which day it is, how much he likes you, and whether you've already talked today. That's why he doesn't repeat himself every time."],
+["p3.js · say() and typeInto()","The box opens and the letters type","<code>say()</code> opens the box with his name. Then <code>typeInto()</code> adds one letter at a time, a few every frame, so it feels like he's talking. Watch:"],
+["p2.js · S","The game remembers","<code>S.talked</code> goes up by one and his hearts go up a little. Nothing is written to the phone yet. That happens at night, when you sleep and <code>save()</code> runs. All of this took less than a blink."]];
+var ftI=0,ftTyping=0;
+function ftShow(){var f=FT[ftI];$("ft").innerHTML='<div class="ft-dots">'+FT.map(function(_,k){return'<i class="'+(k<=ftI?"on":"")+'"></i>'}).join("")+'</div><div class="ft-file">'+f[0]+'</div><h4>'+(ftI+1)+'. '+f[1]+'</h4><p>'+f[2]+'</p>'+(ftI===4?'<div class="ft-type"><b>Tom:</b> <span id="ft-tx"></span></div>':'')+'<div class="row" style="gap:6px"><button class="btn ghost" type="button" id="ft-b"'+(ftI?'':' disabled')+'>◀ Back</button><button class="btn" type="button" id="ft-n">'+(ftI<FT.length-1?'Next ▶':'↺ Again')+'</button></div>';
+ $("ft-b").onclick=function(){if(ftI){ftI--;ftShow()}};$("ft-n").onclick=function(){ftI=ftI<FT.length-1?ftI+1:0;ftShow()};
+ clearInterval(ftTyping);if(ftI===4){var line="Morning! The turnips are looking good this year. Don't tell my wife I said they're better than hers.",n=0;ftTyping=setInterval(function(){var e=$("ft-tx");if(!e){clearInterval(ftTyping);return}n++;e.textContent=line.slice(0,n);if(n>=line.length)clearInterval(ftTyping)},45)}}
+ftShow();
+/* ---------- build a person ---------- */
+var BP={d:[["","Her shadow on the ground",[9,30,14,3,"#00000030"]],["","Her skirt",[8,22,16,10,"#15151a"]],["","The bottom of the skirt, a bit wider",[7,26,18,5,"#15151a"]],["","Left shoe",[9,30,6,3,"#4a1f2a"]],["","Right shoe",[17,30,6,3,"#4a1f2a"]],["","Her top",[8,13,16,11,"#15151a"]],["","The jacket, left side",[8,13,5,11,"#1f5f78"]],["","The jacket, right side",[19,13,5,11,"#1f5f78"]],["","Left arm",[5,14,4,9,"#1f5f78"]],["","Right arm",[23,14,4,9,"#1f5f78"]],["","Left hand",[5,22,4,3,"#a8683f"]],["","Right hand",[23,22,4,3,"#a8683f"]],["","Her scarf, the top part",[7,-3,18,16,"#d9b08c"]],["","Her scarf, falling over the shoulders",[6,9,20,8,"#d9b08c"]],["","A shadow fold in the scarf",[8,14,8,6,"#c99f7a"]],["","Her face",[10,2,12,9,"#a8683f"]],["","Her fringe peeking out",[9,0,14,2,"#1d1d26"]],["","Left eye",[12,5,2,2,"#111"]],["","Right eye",[18,5,2,2,"#111"]],["","Left eyebrow",[11,4,4,1,"#111"]],["","Right eyebrow. Done, that's you. 💛",[17,4,4,1,"#111"]]],
+m:[["","My shadow on the ground",[9,30,14,3,"#00000030"]],["","Left leg",[10,24,5,7,"#8c8c86"]],["","Right leg",[17,24,5,7,"#8c8c86"]],["","Left shoe",[9,30,6,3,"#2a2a2a"]],["","Right shoe",[17,30,6,3,"#2a2a2a"]],["","My shirt",[8,13,16,12,"#1f2a4a"]],["","Left arm",[5,14,4,9,"#1f2a4a"]],["","Right arm",[23,14,4,9,"#1f2a4a"]],["","Left hand",[5,22,4,3,"#8a5a3c"]],["","Right hand",[23,22,4,3,"#8a5a3c"]],["","My head",[10,2,12,11,"#8a5a3c"]],["","My hair",[9,-2,14,6,"#1a1a1a"]],["","The beard. Very important.",[10,9,12,5,"#2a1c14"]],["","Left eye",[12,6,2,2,"#111"]],["","Right eye. Done, that's me. 😎",[18,6,2,2,"#111"]]]};
+var bpW="d",bpc=$("bp-cv").getContext("2d");
+function bpDraw(){var L=BP[bpW],n=+$("bp-r").value;bpc.clearRect(0,0,32,40);for(var i=0;i<n;i++){var r=L[i][2];bpc.fillStyle=r[4];bpc.fillRect(r[0],r[1]+4,r[2],r[3])}
+ $("bp-what").textContent=n?n+" of "+L.length+" · "+L[n-1][1]:"An empty screen. Drag the slider →";
+ $("bp-code").innerHTML=L.map(function(l,i){var r=l[2];return'<div class="'+(i===n-1?"hl":i>=n?"dim":"")+'">R(px+'+r[0]+', py+'+r[1]+', '+r[2]+', '+r[3]+', "'+r[4]+'")</div>'}).join("");
+ var h=$("bp-code").querySelector(".hl");if(h)$("bp-code").scrollTop=h.offsetTop-$("bp-code").offsetTop-60}
+function bpSet(w){bpW=w;$("bp-r").max=BP[w].length;$("bp-r").value=0;$("bp-d").classList.toggle("on",w==="d");$("bp-m").classList.toggle("on",w==="m");bpDraw();var k=0;clearInterval(bpSet.iv);bpSet.iv=setInterval(function(){k++;$("bp-r").value=k;bpDraw();if(k>=BP[w].length)clearInterval(bpSet.iv)},260)}
+$("bp-r").oninput=function(){clearInterval(bpSet.iv);bpDraw()};$("bp-d").onclick=function(){bpSet("d")};$("bp-m").onclick=function(){bpSet("m")};
+var bpSeen=false,bpIo="IntersectionObserver" in window?new IntersectionObserver(function(es){if(es[0].isIntersecting&&!bpSeen){bpSeen=true;bpSet("d")}},{threshold:.4}):null;if(bpIo)bpIo.observe($("bp-cv"));else bpSet("d");
+/* ---------- save demo ---------- */
+var SM={day:1,min:360,coins:40,inv:{seeds:3,turnips:0},love:{tom:0},talked:0},smPrev="";
+var SMB=[["🌱 Plant a seed",function(){if(SM.inv.seeds<1)return"No seeds left! Sell something and buy more. (The game checks this with an if.)";SM.inv.seeds--;SM.min+=10;return"inv.seeds went down by one. Ten minutes passed on the clock."}],
+["🥕 Harvest",function(){SM.inv.turnips+=2;SM.min+=10;return"inv.turnips went up by two."}],
+["💰 Sell turnips",function(){if(!SM.inv.turnips)return"Nothing to sell yet. Harvest first.";var c=SM.inv.turnips*15;SM.coins+=c;SM.inv.turnips=0;return"coins went up by "+c+", and turnips went back to 0."}],
+["🛒 Buy seeds",function(){if(SM.coins<20)return"Not enough coins. Seeds cost 20.";SM.coins-=20;SM.inv.seeds+=3;return"coins went down by 20, seeds went up by 3."}],
+["💬 Talk to Tom",function(){SM.talked++;SM.love.tom=Math.min(10,SM.love.tom+1);SM.min+=5;return"talked and love.tom both went up by one."}],
+["🌙 Sleep and save",function(){SM.day++;SM.min=360;var t=JSON.stringify(SM);$("sm-t").textContent=t;try{localStorage.setItem("cook-demo-save",t)}catch(e){}return"day went up, the clock went back to 6am (360 minutes), and S was turned into that line of text on the right. That text is the save. If you close the page and come back, the game reads it and builds S again."}]];
+$("sm-btns").innerHTML=SMB.map(function(b,i){return'<button class="btn ghost" type="button" data-i="'+i+'">'+b[0]+'</button>'}).join("");
+function smRender(){var lines=JSON.stringify(SM,null,2).split("\n"),old=smPrev.split("\n");$("sm-s").innerHTML="S = "+lines.map(function(l,i){return l===old[i]||!smPrev?esc(l):'<span class="flash">'+esc(l)+'</span>'}).join("\n");smPrev=lines.join("\n")}
+[].forEach.call($("sm-btns").children,function(b){b.onclick=function(){$("sm-say").innerHTML="👉 "+SMB[+b.dataset.i][1]();smRender()}});smRender();
+$("sm-say").innerHTML="👉 Press a button. The line that changes will light up.";
+/* ---------- layer cake ---------- */
+var XCAKE=[["🧱 The engine","p1 to p4, music, scenes","#ffd34d"],["🏘️ The valley and its people","villagers, houses, campfires","#ffb347"],["💗 Chapter 2","only on chapter 2","#ff7eb6"],["🗝️ Chapters 3 and 4","the dungeon, the thin place","#a77bff"],["⚔️ Chapter 5 and the ending","heroes, the Door","#2ec4a6"],["✨ Little add ons","joystick, photo mode, exit button","#8fd6ff"],["🎀 The closing bracket","tail.js ties the bow","#ffd6e6"]];
+$("xcake").innerHTML=XCAKE.map(function(c,i){return'<div style="background:'+c[2]+';margin:0 '+(i*4)+'px">'+c[0]+'<small>'+c[1]+'</small></div>'}).join("");
+/* ---------- biggest files ---------- */
+var big=Object.keys(F).sort(function(a,b){return F[b].b-F[a].b}).slice(0,8);
+$("big8").innerHTML=big.map(function(f){return'<button type="button" data-f="'+f+'"><span>'+f+'</span><i style="width:'+Math.max(4,F[f].b/maxB*100)+'%"></i><small>'+kb(F[f].b)+'</small></button>'}).join("");
+[].forEach.call($("big8").children,function(b){b.onclick=function(){show(b.dataset.f);$("cx-panel").scrollIntoView({behavior:"smooth",block:"center"})}});
+/* ---------- dictionary ---------- */
+var GL=[["JavaScript","The language the game is written in. Every browser can read it."],["frame","One single picture. The game draws about 60 every second."],["canvas","The rectangle on the page the game draws on, like a blank sheet of paper."],["pixel","One tiny square of colour. Everything you see is made of them."],["variable","A labelled box holding a value, like S.coins."],["function","A named recipe of steps, like person() or say()."],["loop","Steps repeated for you, like drawing every square of the map."],["if","A decision. Only do this when that is true."],["object","A box of boxes, like a villager or the save file S."],["bug","A mistake in the recipe that makes the game do something wrong."],["build","Gluing all the small files together into the final pages."],["save","Turning S into text and keeping it on your phone."],["#ff7eb6","A colour code. Two letters each for red, green and blue."],["GitHub","The free website that hosts the game, so it has a real link."]];
+$("gl").innerHTML=GL.map(function(g){return'<div><b>'+esc(g[0])+'</b><br>'+g[1]+'</div>'}).join("");
 /* ---------- playground ---------- */
 var EX={
 "🌸 A flower":'sky("#bfe6ff", "#fff0f6")\nrect(0, 56, 96, 16, "#7cc86a")\n\n// the stem\nline(48, 56, 48, 36, "#3f8a4a")\n\n// six petals in a circle\nfor (let i = 0; i < 6; i++) {\n  let a = i * Math.PI / 3\n  circle(48 + Math.cos(a) * 6, 32 + Math.sin(a) * 6, 4, "#ff8fb1")\n}\ncircle(48, 32, 3, "#ffd34d")',
-"❄️ Make it snow":'// draw(t) runs again and again. t is the time in seconds.\nfunction draw(t) {\n  sky("#1a2a5a", "#4a5a9a")\n  rect(0, 60, 96, 12, "#ffffff")\n  for (let i = 0; i < 50; i++) {\n    let x = (i * 23 + Math.sin(t + i) * 3) % 96\n    let y = (t * 12 + i * 37) % 72\n    px(x, y, "#ffffff")\n  }\n}',
+"❄️ Make it snow":'// draw(t) runs again and again. t is the time in seconds.\nfunction draw(t) {\n  sky("#1a2a5a", "#4a5a9a")\n  rect(0, 60, 96, 12, "#ffffff")\n  house(20, 60, "#c86a5a")\n  for (let i = 0; i < 50; i++) {\n    let x = (i * 23 + Math.sin(t + i) * 3) % 96\n    let y = (t * 12 + i * 37) % 72\n    px(x, y, "#ffffff")\n  }\n}',
 "🧍 The two of us":'sky("#ffd6a0", "#ffb3d4")\nrect(0, 54, 96, 18, "#8fd07a")\ntree(14, 54)\ntree(84, 54)\n\nperson(38, 54, "#3a6a8a")   // you can change these colours\nperson(54, 54, "#c86a8a")\n\nheart(48, 30, "#ff5c93")\ntext("D & D", 34, 8, "#ffffff")',
 "🌅 Sunset valley":'function draw(t) {\n  sky("#ff8a6a", "#ffe0a0")\n  let sunY = 30 + Math.sin(t / 3) * 6\n  circle(70, sunY, 10, "#fff2a0")\n  for (let x = 0; x < 96; x++) {\n    let h = 50 + Math.sin(x / 9) * 5\n    line(x, h, x, 72, "#6a4a7a")\n  }\n  rect(0, 62, 96, 10, "#3a2a4a")\n}',
-"⭐ Random stars":'sky("#0a0f2a", "#2a2a6a")\nfor (let i = 0; i < 80; i++) {\n  px(random(0, 96), random(0, 60), "#ffffff")\n}\ncircle(76, 16, 7, "#fff6d0")\ncircle(79, 13, 6, "#0a0f2a")\ntext("goodnight", 6, 60, "#ffd34d")'};
-var REF=[["sky(top, bottom)","Fills the screen with a gradient between two colours."],["rect(x, y, w, h, colour)","A rectangle. Most of the game is made of these."],["px(x, y, colour)","One single square."],["circle(x, y, r, colour)","A filled circle with radius r."],["line(x1, y1, x2, y2, colour)","A straight line between two points."],["text(words, x, y, colour)","Little pixel text."],["heart(x, y, colour)","A heart. Obviously."],["tree(x, y)","A tree standing at x, y."],["person(x, y, shirt)","A tiny person standing at x, y."],["random(a, b)","A random whole number from a up to b."],["function draw(t) { }","If you write this, it runs again and again, so things can move."],["// a note","Anything after two slashes is a note for you. The computer skips it."]];
-var CH=["Make the flower purple. (Hint: change \"#ff8fb1\".)","Give the flower 8 petals instead of 6.","Make the snow fall twice as fast.","Add a third person to “The two of us”.","Move the sun in “Sunset valley” to the left.","Write your own name with text().","Draw a house with rect(): a box and a roof.","Make something that moves, all by yourself. ⭐"];
+"⭐ Random stars":'sky("#0a0f2a", "#2a2a6a")\nfor (let i = 0; i < 80; i++) {\n  px(random(0, 96), random(0, 60), "#ffffff")\n}\nmoon(76, 16)\nstar(20, 14, "#ffd34d")\ntext("goodnight", 6, 60, "#ffd34d")',
+"👆 Draw with your finger":'// touch or drag on the screen!\nsky("#fff0f6")\nfunction draw(t) {\n  if (touching) {\n    circle(tapX, tapY, 2, "#ff5c93")\n  }\n}'};
+var LS=[
+["1 · Where things go","Every drawing needs to know <b>where</b>. The screen is a grid of tiny squares, 96 across and 72 down. You say a place with two numbers: <code>x</code> (how far across) and <code>y</code> (how far down). The top left corner is <code>0, 0</code>.","<code>rect(x, y, width, height, colour)</code> draws a rectangle. Its first two numbers are where its top left corner goes, the next two are how big it is.",'// a pink square, 10 across and 10 down\nrect(10, 10, 20, 20, "#ff5c93")\n\n// a blue bar along the bottom\nrect(0, 62, 96, 10, "#3a6a8a")',["Move the pink square to the bottom right. (Hint: bigger x and y.)","Make it twice as wide by changing one number.","Tap ▦ Grid and touch the screen. The x and y show up underneath."],"The whole valley map uses this exact idea. Every tile has an x and a y."],
+["2 · Colours","Colours are written as a <b>#</b> and six letters or numbers, like <code>#ff5c93</code>. They come in three pairs: how much <b style=\"color:#ff6f5e\">red</b>, how much <b style=\"color:#2ec4a6\">green</b>, how much <b style=\"color:#8fb8ff\">blue</b>. <code>00</code> means none, <code>ff</code> means all of it.","So <code>#ff0000</code> is pure red, <code>#000000</code> is black (no light at all), and <code>#ffffff</code> is white (all of it). You don't have to remember any of this: tap 🎨 Colour and pick one.",'rect(4, 10, 28, 28, "#ff0000")   // all red\nrect(34, 10, 28, 28, "#00ff00")  // all green\nrect(64, 10, 28, 28, "#0000ff")  // all blue\n\nrect(4, 44, 28, 20, "#ff00ff")   // red + blue\nrect(34, 44, 28, 20, "#ffff00")  // red + green\nrect(64, 44, 28, 20, "#ffffff")  // everything',["Change the last square to your favourite colour using 🎨.","Make a grey square. (Hint: same amount of all three, like #888888.)"],"Your outfits in the game are just lists of these codes, one for the scarf, one for the top, one for the shoes."],
+["3 · Variables","A variable is a <b>labelled box</b>. You put a value in once, give it a name, and use the name everywhere. Change the box, and everything that uses it changes too.","<code>let size = 12</code> makes a box called size with 12 inside.",'let size = 12\nlet colour = "#a77bff"\n\nrect(10, 20, size, size, colour)\nrect(40, 20, size, size, colour)\nrect(70, 20, size, size, colour)',["Change size to 20. All three squares grow at once.","Change colour once. All three change.","Make a new variable called y and use it for all three y numbers."],"Your coins, the day and the time are all variables inside the save box S."],
+["4 · Loops","A loop <b>repeats</b> for you. Instead of writing ten lines for ten squares, you write one line and say how many times.","<code>for (let i = 0; i < 10; i++)</code> reads as: start i at 0, keep going while i is less than 10, add 1 each time. Inside, i is 0, then 1, then 2... up to 9.",'sky("#1a2a5a")\nfor (let i = 0; i < 10; i++) {\n  rect(i * 9 + 4, 30, 7, 7, "#ffd34d")\n}',["Make it 20 squares. (Hint: they'll need to be smaller and closer.)","Change 30 to i * 6 so they go down like stairs.","Put a second loop inside the first for a whole grid of squares."],"The map is drawn with two loops like this, one for rows and one for columns."],
+["5 · If","<code>if</code> lets your code <b>decide</b>. It checks something, and only runs the steps inside when it's true. <code>else</code> says what to do otherwise.","<code>i % 2 === 0</code> means \"i divides by 2 with nothing left over\", so it's true for 0, 2, 4, 6...",'sky("#fff0f6")\nfor (let i = 0; i < 12; i++) {\n  if (i % 2 === 0) {\n    circle(i * 8 + 4, 36, 3, "#ff5c93")\n  } else {\n    circle(i * 8 + 4, 36, 3, "#3a6a8a")\n  }\n}',["Make every third one a different colour. (Hint: i % 3.)","Add an if that only draws a heart when i is bigger than 8."],"This is how the game knows it's midnight: if the clock is past 1440 minutes, you pass out."],
+["6 · Your own function","A function is a <b>recipe with a name</b>. Write the steps once, then use the name as many times as you want, in different places.","Inside the brackets go the things that change each time, like where to draw it.",'function cat(x, y) {\n  rect(x, y, 10, 7, "#f2a65a")          // body\n  rect(x + 7, y - 5, 7, 6, "#f2a65a")   // head\n  px(x + 8, y - 6, "#f2a65a")          // ear\n  px(x + 12, y - 6, "#f2a65a")         // ear\n  px(x + 9, y - 3, "#111")             // eye\n  px(x + 12, y - 3, "#111")            // eye\n  rect(x - 3, y, 3, 1, "#f2a65a")       // tail\n}\n\nsky("#cfefff", "#ffffff")\ncat(10, 50)\ncat(40, 40)\ncat(70, 55)',["Add a fourth cat somewhere.","Give the function a third thing, colour, and make one ginger and one black cat.","Use a loop to draw a whole row of cats."],"person() in the game is a function like this. Every villager, you and me are drawn by calling it."],
+["7 · Make it move","If you write a function called <code>draw(t)</code>, it runs again and again, about 60 times a second. <code>t</code> is how many seconds have passed. Use t in a number and that number changes, so things move.","<code>Math.sin(t)</code> swings smoothly between 1 and minus 1, back and forth forever. Perfect for bobbing and floating.",'function draw(t) {\n  sky("#bfe6ff")\n  let x = (t * 20) % 96          // slides across, then starts again\n  let y = 30 + Math.sin(t * 3) * 8 // bobs up and down\n  heart(x, y, "#ff5c93")\n}',["Make the heart go twice as fast. (Hint: t * 40.)","Make it bob higher.","Add a second heart going the other way. (Hint: 96 - x.)"],"Every moving thing in the game, from clouds to fish, moves this way."],
+["8 · Touch it","Now make it react to you. Three words are always ready: <code>tapX</code> and <code>tapY</code> say where your finger is, and <code>touching</code> is true while your finger is on the screen.","Put them inside draw(t), and your drawing follows your finger.",'function draw(t) {\n  sky("#2a1438", "#5a2a6a")\n  if (touching) {\n    heart(tapX, tapY, "#ff5c93")\n    text("hi!", tapX - 5, tapY - 10, "#ffd34d")\n  } else {\n    text("touch me", 30, 34, "#ffffff")\n  }\n}',["Draw a person at your finger instead of a heart.","Take sky() out of draw so it leaves a trail, like painting.","Make something that runs away from your finger. ⭐"],"The joystick does exactly this: it reads where your thumb is, every frame."]];
+var lsDone={};try{lsDone=JSON.parse(localStorage.getItem("cook-ls")||"{}")}catch(e){}
+$("ls-tabs").innerHTML=LS.map(function(l,i){return'<button type="button" data-i="'+i+'">'+(i+1)+'</button>'}).join("");
+function lsMark(){[].forEach.call($("ls-tabs").children,function(b,k){b.classList.toggle("dn",!!lsDone[k])})}
+function lsShow(i){[].forEach.call($("ls-tabs").children,function(b,k){b.classList.toggle("on",k===i)});var l=LS[i];
+ $("ls").innerHTML='<h3>Lesson '+l[0]+'</h3><p>'+l[1]+'</p><p>'+l[2]+'</p><div class="code">'+esc(l[3])+'</div><div class="row" style="gap:6px;flex-wrap:wrap"><button class="btn" type="button" id="ls-load">✏️ Put it in the editor</button>'+(i<LS.length-1?'<button class="btn ghost" type="button" id="ls-next">Next lesson ▶</button>':'')+'</div><div class="ls-try"><b>👉 Try this</b><ul>'+l[4].map(function(t){return'<li>'+t+'</li>'}).join("")+'</ul></div><p class="ls-game">🎮 In the game: '+l[5]+'</p>';
+ var c=$("ls");c.style.animation="none";void c.offsetWidth;c.style.animation="";
+ $("ls-load").onclick=function(){$("pg-code").value=l[3];cur=null;run();lsDone[i]=1;try{localStorage.setItem("cook-ls",JSON.stringify(lsDone))}catch(e){}lsMark();$("pg-code").scrollIntoView({behavior:"smooth",block:"center"})};
+ if($("ls-next"))$("ls-next").onclick=function(){lsShow(i+1);$("ls").scrollIntoView({behavior:"smooth",block:"nearest"})}}
+[].forEach.call($("ls-tabs").children,function(b){b.onclick=function(){lsShow(+b.dataset.i)}});lsMark();lsShow(0);
+var REF=[["sky(top, bottom)","Fills the screen with a colour, or fades between two."],["rect(x, y, w, h, colour)","A rectangle. Most of the game is made of these."],["px(x, y, colour)","One single square."],["circle(x, y, r, colour)","A filled circle. r is how far from the middle to the edge."],["line(x1, y1, x2, y2, colour)","A straight line between two points."],["text(words, x, y, colour)","Little pixel letters."],["heart(x, y, colour)","A heart. Obviously."],["star(x, y, colour)","A little twinkly star."],["moon(x, y)","A crescent moon."],["tree(x, y)","A tree standing at x, y."],["house(x, y, colour)","A little house standing at x, y."],["person(x, y, shirt)","A tiny person standing at x, y."],["random(a, b)","A random whole number from a up to b."],["function draw(t) { }","Runs again and again, so things can move. t is seconds."],["tapX, tapY, touching","Where your finger is, and whether it's on the screen."],["// a note","Anything after two slashes is a note for you. The computer skips it."]];
+var OOPS=[["\"… is not defined\"","I don't know that word. Check the spelling, and capitals matter: Rect isn't rect."],["\"missing ) …\" or \"Unexpected token\"","A bracket or a comma is missing. Every ( needs a ), and things in a list need commas between them."],["\"Unexpected end of input\"","A { was opened and never closed. Add a } at the end."],["Nothing shows up","It might be off the screen. x has to be between 0 and 95, y between 0 and 71. Or it's the same colour as the sky."],["\"Invalid or unexpected token\"","A quote is missing. Every colour needs \" at both ends, like \"#ff5c93\"."],["It's frozen","A loop that never ends. Check the middle part of your for: it has to become false at some point."]];
+var CH=[["Make the flower purple.","Find the petal colour \"#ff8fb1\" and use 🎨 to swap it.",'circle(..., 4, "#a77bff")'],["Give the flower 8 petals instead of 6.","Two numbers need to change: how many times the loop runs, and how far apart the petals are. A full circle is Math.PI * 2.",'for (let i = 0; i < 8; i++) {\n  let a = i * Math.PI / 4'],["Make the snow fall twice as fast.","The speed is the number multiplied by t.",'let y = (t * 24 + i * 37) % 72'],["Add a third person to The two of us.","Copy one person line and change its x.",'person(70, 54, "#ffd34d")'],["Move the sun in Sunset valley to the left.","The sun is the circle. Its first number is x.",'circle(25, sunY, 10, "#fff2a0")'],["Write your own name with text().","Words go inside quotes.",'text("danoya", 30, 30, "#ff5c93")'],["Draw a house with rect() and line(), without using house().","A big rect for the walls, a smaller one for the door, and two lines for the roof.",'rect(30, 40, 30, 22, "#c86a5a")\nrect(42, 50, 6, 12, "#6a3a2a")\nline(28, 40, 45, 26, "#7a2a2a")\nline(45, 26, 62, 40, "#7a2a2a")'],["Make something that moves, all by yourself. ⭐","Start with function draw(t) and use t in any number.",'function draw(t) {\n  sky("#000")\n  star(48 + Math.sin(t) * 30, 36, "#ffd34d")\n}'],["Make a drawing that follows your finger.","Lesson 8 shows tapX, tapY and touching.",'function draw(t) {\n  sky("#fff")\n  person(tapX, tapY, "#3a6a8a")\n}'],["Draw the two of us under the stars, with a moon. 💛","Mix Random stars and The two of us together.",'sky("#0a0f2a", "#2a2a6a")\nfor (let i = 0; i < 60; i++) px(random(0,96), random(0,50), "#fff")\nmoon(80, 14)\nrect(0, 58, 96, 14, "#2a4a3a")\nperson(42, 60, "#3a6a8a")\nperson(54, 60, "#c86a8a")\nheart(48, 38, "#ff5c93")']];
 $("pg-ref").innerHTML=REF.map(function(r){return'<div><code>'+esc(r[0])+'</code><br>'+r[1]+'</div>'}).join("");
+$("pg-oops").innerHTML=OOPS.map(function(r){return'<div><code>'+esc(r[0])+'</code><br>'+r[1]+'</div>'}).join("");
 var done={};try{done=JSON.parse(localStorage.getItem("cook-ch")||"{}")}catch(e){}
-$("pg-ch").innerHTML=CH.map(function(c,i){return'<label><input type="checkbox" data-i="'+i+'"'+(done[i]?" checked":"")+'><span>'+c+'</span></label>'}).join("");
+$("pg-ch").innerHTML=CH.map(function(c,i){return'<label><input type="checkbox" data-i="'+i+'"'+(done[i]?" checked":"")+'><span>'+c[0]+'</span></label><details><summary>💡 Hint</summary>'+c[1]+'<details><summary>👀 Show me the answer</summary><pre>'+esc(c[2])+'</pre></details></details>'}).join("");
 [].forEach.call(document.querySelectorAll("#pg-ch input"),function(cb){cb.onchange=function(){done[cb.dataset.i]=cb.checked;try{localStorage.setItem("cook-ch",JSON.stringify(done))}catch(e){}}});
 var cv=$("pg-cv"),g=cv.getContext("2d"),cur="🌸 A flower",raf=0;
-var FONT={"a":"0110100111111001","b":"1110111010011110","c":"0111100010000111","d":"1110100110011110","e":"1111111010001111","f":"1111111010001000","g":"0111100010110111","h":"1001111110011001","i":"1110010001001110","j":"0011000110010110","k":"1001101011001010","l":"1000100010001111","m":"1001111110011001","n":"1001110110111001","o":"0110100110010110","p":"1110100111101000","q":"0110100110110111","r":"1110100111101001","s":"0111011000011110","t":"1111010001000100","u":"1001100110010110","v":"1001100101100110","w":"1001100111111001","x":"1001011001101001","y":"1001011000100100","z":"1111001001001111","0":"0110101111010110","1":"0100110001001110","2":"1110001001001111","3":"1110011000011110","4":"1001100111110001","5":"1111111000011110","6":"0111111010010110","7":"1111000100100100","8":"0110011010010110","9":"0110100101110001","&":"0100101001011010","!":"0100010000000100","?":"1110001000000100","'":"0100010000000000",".":"0000000000000100",",":"0000000001001000","-":"0000111100000000",":":"0000010000000100","♥":"1010111101100100"};
+var FONT={"a":"0110100111111001","b":"1110111010011110","c":"0111100010000111","d":"1110100110011110","e":"1111111010001111","f":"1111111010001000","g":"0111100010110111","h":"1001111110011001","i":"1110010001001110","j":"0011000110010110","k":"1001101011001010","l":"1000100010001111","m":"1101101110011001","n":"1001110110111001","o":"0110100110010110","p":"1110100111101000","q":"0110100110110111","r":"1110100111101001","s":"0111011000011110","t":"1111010001000100","u":"1001100110010110","v":"1001100101100110","w":"1001100111111001","x":"1001011001101001","y":"1001011000100100","z":"1111001001001111","0":"0110101111010110","1":"0100110001001110","2":"1110001001001111","3":"1110011000011110","4":"1001100111110001","5":"1111111000011110","6":"0111111010010110","7":"1111000100100100","8":"0110011010010110","9":"0110100101110001","&":"0100101001011010","!":"0100010000000100","?":"1110001000000100","'":"0100010000000000",".":"0000000000000100",",":"0000000001001000","-":"0000111100000000",":":"0000010000000100","♥":"1010111101100100"};
 var API={
+ tapX:48,tapY:36,touching:false,
  sky:function(a,b){var gr=g.createLinearGradient(0,0,0,72);gr.addColorStop(0,a);gr.addColorStop(1,b||a);g.fillStyle=gr;g.fillRect(0,0,96,72)},
  rect:function(x,y,w,h,c){g.fillStyle=c||"#000";g.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h))},
  px:function(x,y,c){g.fillStyle=c||"#000";g.fillRect(Math.round(x),Math.round(y),1,1)},
@@ -1063,17 +1286,29 @@ var API={
  line:function(x1,y1,x2,y2,c){g.fillStyle=c||"#000";var n=Math.max(Math.abs(x2-x1),Math.abs(y2-y1),1);for(var i=0;i<=n;i++)g.fillRect(Math.round(x1+(x2-x1)*i/n),Math.round(y1+(y2-y1)*i/n),1,1)},
  text:function(s,x,y,c){g.fillStyle=c||"#000";var cx=Math.round(x);String(s).toLowerCase().split("").forEach(function(ch){var f=FONT[ch];if(ch===" "){cx+=3;return}if(!f){cx+=5;return}for(var j=0;j<16;j++)if(f[j]==="1")g.fillRect(cx+(j%4),Math.round(y)+Math.floor(j/4),1,1);cx+=5})},
  heart:function(x,y,c){var H=["0110110","1111111","1111111","0111110","0011100","0001000"];g.fillStyle=c||"#ff5c93";H.forEach(function(r,j){for(var i=0;i<7;i++)if(r[i]==="1")g.fillRect(Math.round(x)-3+i,Math.round(y)-3+j,1,1)})},
+ star:function(x,y,c){x=Math.round(x);y=Math.round(y);g.fillStyle=c||"#ffd34d";g.fillRect(x,y-2,1,5);g.fillRect(x-2,y,5,1);g.fillStyle="#ffffff";g.fillRect(x,y,1,1)},
+ moon:function(x,y){API.circle(x,y,6,"#fff6d0");g.save();g.globalCompositeOperation="destination-out";API.circle(x+3,y-2,5,"#000");g.restore()},
  tree:function(x,y){API.rect(x-1,y-8,3,8,"#7a4a2a");API.circle(x,y-12,6,"#3f8a4a");API.circle(x-3,y-10,4,"#4aa058")},
+ house:function(x,y,c){API.rect(x-8,y-12,17,12,c||"#c86a5a");for(var i=0;i<8;i++)API.rect(x-9+i,y-13-i,19-i*2,1,"#7a2a2a");API.rect(x-2,y-6,4,6,"#5a3a2a");API.rect(x+4,y-9,3,3,"#ffe9a0")},
  person:function(x,y,c){API.rect(x-2,y-3,2,3,"#3a2a3a");API.rect(x+1,y-3,2,3,"#3a2a3a");API.rect(x-3,y-9,7,6,c||"#3a6a8a");API.rect(x-2,y-15,5,6,"#a8683f");API.rect(x-2,y-16,5,2,"#1a1a1a");API.px(x-1,y-12,"#111");API.px(x+1,y-12,"#111")},
  random:function(a,b){return Math.floor(a+Math.random()*(b-a+1))},
  Math:Math};
-function run(){cancelAnimationFrame(raf);var src=$("pg-code").value;try{localStorage.setItem("cook-play",src)}catch(e){}g.setTransform(1,0,0,1,0,0);g.fillStyle="#fff";g.fillRect(0,0,96,72);var err=$("pg-err");
+function pxy(e){var r=cv.getBoundingClientRect();return[Math.max(0,Math.min(95,Math.floor((e.clientX-r.left)/r.width*96))),Math.max(0,Math.min(71,Math.floor((e.clientY-r.top)/r.height*72)))]}
+cv.addEventListener("pointerdown",function(e){var p=pxy(e);API.tapX=p[0];API.tapY=p[1];API.touching=true;$("pg-xy").textContent="x "+p[0]+", y "+p[1];try{cv.setPointerCapture(e.pointerId)}catch(_){}e.preventDefault()});
+cv.addEventListener("pointermove",function(e){var p=pxy(e);$("pg-xy").textContent="x "+p[0]+", y "+p[1];if(API.touching||e.pointerType==="mouse"){API.tapX=p[0];API.tapY=p[1]}});
+["pointerup","pointercancel"].forEach(function(k){cv.addEventListener(k,function(){API.touching=false})});
+function kind(m){if(/is not defined/.test(m))return"I don't know the word \""+m.split(" ")[0]+"\". Check the spelling, capitals matter.";if(/end of input/.test(m))return"A { was opened but never closed. Add a } at the end.";if(/Invalid or unexpected token|unterminated string/i.test(m))return"A quote is missing. Colours need \" at both ends.";if(/Unexpected token|missing \)|expected/i.test(m))return"A bracket or comma is missing or extra. Every ( needs a ).";return m}
+function run(){cancelAnimationFrame(raf);var src=$("pg-code").value;try{localStorage.setItem("cook-play",src)}catch(e){}g.setTransform(1,0,0,1,0,0);g.globalCompositeOperation="source-over";g.fillStyle="#fff";g.fillRect(0,0,96,72);var err=$("pg-err");
  try{var fn=new Function("api","with(api){\n"+src+"\n;return typeof draw==='function'?draw:null}");var d=fn(API);err.className="ok";err.textContent=d?"✓ Running. It's moving! Change something and press Run again.":"✓ Done! Change a number and press Run again.";
-  if(d){var t0=performance.now();(function loop(){try{d((performance.now()-t0)/1000)}catch(e){err.className="";err.textContent="Oops: "+e.message;return}raf=requestAnimationFrame(loop)})()}}
- catch(e){err.className="";err.textContent="Oops: "+e.message+". Check your brackets and quotes. Every ( needs a ) and every \" needs a partner."}}
+  if(d){var t0=performance.now();(function loop(){try{d((performance.now()-t0)/1000)}catch(e){err.className="";err.textContent="Oops: "+kind(e.message);return}raf=requestAnimationFrame(loop)})()}}
+ catch(e){err.className="";err.textContent="Oops: "+kind(e.message)+" (Look at 🩹 When it says Oops below.)"}}
 $("pg-ex").innerHTML=Object.keys(EX).map(function(k){return'<button type="button" data-k="'+k+'">'+k+'</button>'}).join("");
 [].forEach.call(document.querySelectorAll("#pg-ex button"),function(b){b.onclick=function(){cur=b.dataset.k;$("pg-code").value=EX[cur];run()}});
-$("pg-run").onclick=run;$("pg-reset").onclick=function(){$("pg-code").value=EX[cur];run()};
+$("pg-run").onclick=run;$("pg-reset").onclick=function(){$("pg-code").value=cur?EX[cur]:LS[0][3];run()};
+$("pg-col").oninput=function(){var ta=$("pg-code"),s=ta.selectionStart||0,e=ta.selectionEnd||0,v=this.value,before=ta.value.slice(0,s),m=before.match(/"#[0-9a-fA-F]{0,6}$/),after=ta.value.slice(e);
+ if(m){var am=after.match(/^[0-9a-fA-F]*"?/);ta.value=before.slice(0,before.length-m[0].length)+'"'+v+'"'+after.slice(am?am[0].length:0);s=before.length-m[0].length+v.length+2}else{ta.value=before+'"'+v+'"'+after;s=s+v.length+2}ta.selectionStart=ta.selectionEnd=s;run()};
+$("pg-gb").onclick=function(){$("pg-grid").classList.toggle("on");this.classList.toggle("on")};
+$("pg-save").onclick=function(){var o=document.createElement("canvas");o.width=768;o.height=576;var oc=o.getContext("2d");oc.imageSmoothingEnabled=false;oc.drawImage(cv,0,0,768,576);var a=document.createElement("a");a.download="my-drawing.png";a.href=o.toDataURL("image/png");document.body.appendChild(a);a.click();a.remove()};
 $("pg-code").addEventListener("keydown",function(e){if(e.key==="Tab"){e.preventDefault();var s=this.selectionStart;this.value=this.value.slice(0,s)+"  "+this.value.slice(this.selectionEnd);this.selectionStart=this.selectionEnd=s+2}if((e.metaKey||e.ctrlKey)&&e.key==="Enter")run()});
 var saved=null;try{saved=localStorage.getItem("cook-play")}catch(e){}$("pg-code").value=saved||EX[cur];run();
 })();
